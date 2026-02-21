@@ -1,0 +1,214 @@
+<html>
+
+<head>
+    <style>
+        .a {
+            text-align: center;
+            margin-left: 395px;
+        }
+
+        body {
+            background: rgb(242, 242, 242);
+        }
+
+        h1 {
+            text-align: center;
+            color: rgb(191, 191, 203);
+            text-shadow: 3px 3px 4px rgb(13, 1, 1);
+            text-decoration: wavy underline;
+
+        }
+
+        .container {
+            display: grid;
+            padding: 10px;
+            grid-template-columns: 350px 350px 350px;
+            grid-gap: 15px;
+            margin-left: 200px;
+            margin-right: 200px;
+            border: solid black;
+
+        }
+
+        .item1 {
+            grid-area: 1/1/ span 1/ span 3;
+            background-color: rgb(229, 155, 229);
+            border: solid black;
+            border-radius: 20px;
+        }
+
+        .item2 {
+            grid-area: 2/1/ span 2/ span 3;
+            background-color: rgb(229, 155, 229);
+            border: solid black;
+            font-size: 19px;
+            padding: 10px;
+            place-items: center;
+            border-radius: 20px;
+        }
+
+        .item3 {
+            grid-area: 4/1/ span 8/span 3;
+            padding: 10px;
+        }
+
+        .item4 {
+            grid-area: 12/2/span 3/span 3;
+            background-color: rgb(229, 155, 229);
+            border: solid black;
+            border-radius: 20px;
+            padding: 10px;
+            margin-right: 15px;
+        }
+
+        .item6 {
+            grid-area: 15/2/18/span 3;
+            background-color: rgb(229, 155, 229);
+            border: solid black;
+            border-radius: 20px;
+            padding: 10px;
+            margin-right: 15px;
+        }
+
+        .item5 {
+            grid-area: 19/2/span 3/span 3;
+            background-color: rgb(229, 155, 229);
+            border: solid black;
+            border-radius: 20px;
+            padding: 10px;
+            margin-right: 15px
+        }
+
+        .item7 {
+            grid-area: 22/1/span 3/span 3;
+            background-color: rgb(229, 155, 229);
+            border-radius: 20px;
+            padding: 10px;
+            border: solid black;
+        }
+
+        .i1 {
+            grid-area: 12/1/span 3/span 1;
+            background-color: rgb(229, 155, 229);
+            border-radius: 20px;
+            border: solid black;
+            padding: 10px;
+        }
+
+        .i2 {
+            grid-area: 15/1/span 3/span 1;
+            background-color: rgb(229, 155, 229);
+            border-radius: 20px;
+            border: solid black;
+            padding: 10px;
+        }
+
+        .i3 {
+            grid-area: 19/1/span 3/span 1;
+            background-color: rgb(229, 155, 229);
+            border-radius: 20px;
+            border: solid black;
+            padding: 10px;
+        }
+
+        .b {
+            text-align: center;
+            padding-bottom: 9px;
+
+            a:link {
+                color: rgb(13, 244, 21);
+                text-decoration: wavy underline;
+            }
+
+            a:visited {
+                color: rgb(152, 11, 152);
+                text-decoration: dotted underline;
+            }
+
+            a:hover {
+                color: rgb(105, 193, 255);
+                text-decoration: underline;
+            }
+
+            a:active {
+                color: rgb(90, 33, 104);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="item1">
+            <marquee behavior="scroll" direction="left" style="margin-left: 300px;
+            margin-right: 300px;">
+                <h1>My Nature World</h1>
+            </marquee>
+        </div>
+        <div class="item2">
+            <nav>Home | About | Gallery | Contact</nav>
+        </div>
+        <div class="item3">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/049/855/296/small/nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-photo.jpg"
+                alt="AI Image" width="1050px" height="500px">
+        </div>
+        <div class="item4">
+
+            <h1>Nature of world</h1>
+
+            <p style="font-size: 15px;">This is a sample website created to demonstrate the use of CSS Grid layout. The
+                layout consists of a
+                header, navigation bar, and an image section. The grid layout allows for easy arrangement of elements on
+                the page.</p>
+        </div>
+        <div class="i1">
+            <p style="font-size: 20px;">Detailed explain about Nature of the world</p>
+            <p>If you want to known more please press "Click Here..!"</p>
+            <div class="b"><a href="https://en.wikipedia.org/wiki/Nature">Click Here..!</a>
+            </div>
+        </div>
+        <div class="item6">
+            <h1> Tree Afforestation and Deforestation </h1>
+            <p>In 2024, global tree cover loss reached alarming levels, with the tropics losing approximately 6.7
+                million hectares of primary rainforest, driven heavily by fires in South America and Canada. While
+                tropical deforestation persists, some areas showed improvements; however, total global tree cover loss
+                in 2024 increased by 5% compared to 2023, totaling 30 million hectares. </p>
+        </div>
+        <div class="i2">
+            <p style="font-size: 20px;">What about Afforestation and Defforestation</p>
+            <p>Do you known most Defforestation in nigeria</p>
+            <div class="b"><a href="https://en.wikipedia.org/wiki/Afforestation">Afforestation</a></div>
+            <div class="b"><a href="https://en.wikipedia.org/wiki/Deforestation_in_Nigeria">Deforestation</a>
+            </div>
+        </div>
+        <div class="item5">
+            <h1> Forest Statistics 2024 </h1>
+            <p style="font-size: 15px;">Deforestation Rates: Global deforestation decreased to 10.9 million hectares
+                per
+                year in 2015–2025, down from 13.6 million in 2000–2015.
+                Net Forest Loss: The annual rate of net forest loss slowed from 10.7 million hectares (1990–2000) to
+                4.12 million hectares (2015–2025).
+                Forest Extent: As of 2025, forests cover approximately 4.14 billion hectares, or 32% of Earth's land
+                area.
+                Total Tree Count: Estimates suggest there are approximately 3.04 trillion trees in the world.
+                Regeneration: Naturally regenerating forests account for 92% of the total forest area, though this
+                has
+                declined by 324 million hectares since 1990</p>
+        </div>
+        <div class="i3">
+            <p style="font-size: 25px;">Do you known the Earth was gift to Mankind from god</p>
+            <p>Explained about Amazon Rainforest</p>
+            <div class="b"><a href="https://en.wikipedia.org/wiki/Amazon_rainforest">Click Here..!</a>
+            </div>
+        </div>
+        <div class="item7">
+            <nav>
+                <a class="a" href="success.html">2024 Nature World. All rights reserved.</a>
+            </nav>
+        </div>
+
+    </div>
+</body>
+
+</html>
